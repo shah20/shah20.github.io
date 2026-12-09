@@ -6,7 +6,7 @@ Live site: **https://shah20.github.io**
 
 ## Tech
 
-- Static HTML and CSS with no build step, frameworks, or JavaScript
+- Static HTML and CSS with a small JavaScript file and no build step or frameworks
 - Hosted on GitHub Pages
 - Light and dark themes that follow the visitor's system preference
 - Responsive layout for mobile, tablet, and desktop
@@ -19,6 +19,7 @@ Live site: **https://shah20.github.io**
 ├── 404.html                      # Custom "page not found" page
 ├── assets/
 │   ├── style.css                 # Shared styles for all pages
+│   ├── site.js                   # Shared site scripts
 │   ├── photo.jpg                 # Profile photo (480×480, optimised)
 │   ├── og-image.jpg              # 1200×630 link-preview card
 │   └── Rushabh_Shah_Resume.pdf   # Resume linked from the site
