@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!--
+  LinkedIn profile cover (1584x396, rendered at 2x for sharpness). Left side stays clear for the profile photo.
+  Regenerate from the repo root:
+
+  Chrome:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files --force-device-scale-factor=2 --window-size=1584,396 --virtual-time-budget=5000 --screenshot=/tmp/linkedin-cover.png "file://$PWD/assets/linkedin-cover.html" && sips -s format jpeg -s formatOptions 90 /tmp/linkedin-cover.png --out assets/linkedin-cover.jpg && rm /tmp/linkedin-cover.png
+
+  Edge:
+  "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge" --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files --force-device-scale-factor=2 --window-size=1584,396 --virtual-time-budget=5000 --screenshot=/tmp/linkedin-cover.png "file://$PWD/assets/linkedin-cover.html" && sips -s format jpeg -s formatOptions 90 /tmp/linkedin-cover.png --out assets/linkedin-cover.jpg && rm /tmp/linkedin-cover.png
+-->
+<html>
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@700&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1584px; height: 396px; overflow: hidden; }
+  body {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 112px;
+    background: #111a33;
+    color: #eef2ff;
+    font-family: Inter, system-ui, sans-serif;
+  }
+  .dots {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(159, 180, 255, .16) 1.2px, transparent 1.2px);
+    background-size: 26px 26px;
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .5) 30%, transparent 55%);
+    mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .5) 30%, transparent 55%);
+  }
+  .glow-left, .glow-right { position: absolute; border-radius: 50%; }
+  .glow-left {
+    width: 640px; height: 640px; left: -220px; top: -320px;
+    background: radial-gradient(circle, rgba(35, 70, 200, .45), transparent 65%);
+  }
+  .glow-right {
+    width: 760px; height: 760px; right: -200px; bottom: -460px;
+    background: radial-gradient(circle, rgba(124, 156, 255, .30), transparent 65%);
+  }
+  .accent {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+    background: linear-gradient(90deg, #2346c8, #86a2ff);
+  }
+  .content { position: relative; z-index: 1; text-align: right; }
+  .label {
+    font: 700 22px/1 "JetBrains Mono", monospace;
+    letter-spacing: .06em; text-transform: uppercase; color: #b9c9ff;
+  }
+  h1 {
+    margin: 18px 0 24px;
+    font-size: 52px; font-weight: 800; line-height: 1.08; letter-spacing: -.04em;
+  }
+  h1 em { font-style: normal; color: #86a2ff; }
+  .row { display: flex; justify-content: flex-end; align-items: center; gap: 12px; }
+  .stat {
+    padding: 9px 20px; border-radius: 999px;
+    background: rgba(255, 255, 255, .13); border: 1.5px solid rgba(255, 255, 255, .28);
+    font-size: 24px; font-weight: 700; color: #ffffff;
+  }
+  .url {
+    display: inline-flex; align-items: center; gap: 12px; margin-top: 18px;
+    font-size: 24px; font-weight: 700; color: #fff;
+  }
+  .mark {
+    display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px;
+    background: #86a2ff; color: #0b1020; font-size: 16px; font-weight: 800;
+  }
+</style>
+</head>
+<body>
+  <div class="dots"></div>
+  <div class="glow-left"></div>
+  <div class="glow-right"></div>
+  <div class="accent"></div>
+  <div class="content">
+    <div class="label">Cloud · Distributed systems · Full-stack</div>
+    <h1>I build cloud-native systems<br>that <em>scale reliably.</em></h1>
+    <div class="row">
+      <span class="stat">10+ years</span>
+      <span class="stat">60M+ events/day</span>
+      <span class="stat">AWS Certified Solutions Architect – Pro</span>
+    </div>
+    <div class="url"><span class="mark">RS</span>shah20.github.io</div>
+  </div>
+</body>
+</html>
